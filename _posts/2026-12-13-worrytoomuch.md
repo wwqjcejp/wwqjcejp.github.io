@@ -2,7 +2,7 @@
 layout: post
 title: 人活着，不要操心太多
 ---
-<div align="center";>
+<div align="center">
 <span style="display: inline-block; background: #F8F8F8; border: 3px solid #46B786; border-radius: 12px; padding: 3px 16px; color: #2e7d32; font-size: 1.4em; font-weight: bold;">唯有热爱可抵岁月漫长</span></div>
 
 <span style="display: block; font-weight: bold; margin-bottom: 4px; font-size: 1.4em; color: #2e7d32;"><br>
