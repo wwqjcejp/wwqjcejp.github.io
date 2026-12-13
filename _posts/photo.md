@@ -1,4 +1,7 @@
-
+---
+layout: post
+title: 图片排列展示
+---
 
 <div align="center";>
 <span style="display: inline-block; background: #e0f2fe; border: 3px solid #7dd3fc; border-radius: 12px; padding: 3px 16px; color: #0c4a6e; font-size: 1.2em; font-weight: 600;">实现图片排列展示和点击全屏预览</span></div></br>
