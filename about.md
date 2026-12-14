@@ -4,12 +4,12 @@ title: About
 permalink: /about/
 ---
 
-Some information about you!
+关于你的一些信息！
 
 ### More Information
 
-A place to include any other types of information that you'd like to include about yourself.
+这里可以填写你想提供的关于自己的其他任何类型的信息。
 
 ### Contact me
 
-[email@domain.com](mailto:email@domain.com)
+[email@domain.com](mailto:jce@jce-net.jp)
