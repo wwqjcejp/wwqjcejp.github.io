@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-一个GitHub入门小白，学习自己简易博客，让晚年生活更丰富多彩......
+一个GitHub入门小白，学习自建简易博客，让晚年生活更丰富多彩......
 
 ### More Information
 
