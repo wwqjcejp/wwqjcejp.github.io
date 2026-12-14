@@ -4,12 +4,12 @@ title: About
 permalink: /about/
 ---
 
-关于你的一些信息！
+一个GitHub入门小白，学习自己简易博客，让晚年生活更丰富多彩......
 
 ### More Information
 
-这里可以填写你想提供的关于自己的其他任何类型的信息。
+利用Jekyll一个静态网站生成器，免费在 GitHub 上托管的简易博客，非常适合个人搭建。
 
 ### Contact me
 
-[email@domain.com](mailto:jce@jce-net.jp)
+[Email](mailto:wwqjcejp@aster.cx)
