@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>图片轮播</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    .slideshow-container {
+      position: relative;
+      max-width: 280px;
+      margin: 50px auto;
+      overflow: hidden;
+    }
+    .slides {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+    }
+    .slide {
+      min-width: 100%;
+    }
+    .slide img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .prev, .next {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: rgba(0, 0, 0, 0.5);
+      color: white;
+      padding: 10px;
+      cursor: pointer;
+      user-select: none;
+    }
+    .prev {
+      left: 10px;
+    }
+    .next {
+      right: 10px;
+    }
+    .dots {
+      text-align: center;
+      padding: 10px;
+    }
+    .dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      margin: 0 5px;
+      background-color: #bbb;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+    .dot.active {
+      background-color: #717171;
+    }
+  </style>
+</head>
+<body>
+  <div class="slideshow-container">
+    <div class="slides">
+	  <div class="slide"><a 
+	  href="https://imgurl.wwqjcejp.link/i/lili/lili2qp01.webp" target="_blank" rel="noopener">
+        <img src="https://imgurl.wwqjcejp.link/i/lili/lili2qp01.webp" alt="Image 1"></a>
+      </div>
+      <div class="slide"><a 
+	  href="https://imgurl.wwqjcejp.link/i/lili/lili2qp02.webp" target="_blank" rel="noopener">
+        <img src="https://imgurl.wwqjcejp.link/i/lili/lili2qp02.webp" alt="Image 2"></a>
+      </div>
+      <div class="slide"><a 
+	  href="https://imgurl.wwqjcejp.link/i/lili/lili2qp03.webp" target="_blank" rel="noopener">
+        <img src="https://imgurl.wwqjcejp.link/i/lili/lili2qp03.webp" alt="Image 3"></a>
+      </div>
+      <div class="slide"><a 
+	  href="https://imgurl.wwqjcejp.link/i/lili/lili2qp04.webp" target="_blank" rel="noopener">
+        <img src="https://imgurl.wwqjcejp.link/i/lili/lili2qp04.webp" alt="Image 4"></a>
+      </div>
+      <div class="slide"><a 
+	  href="https://imgurl.wwqjcejp.link/i/lili/lili2qp05.webp" target="_blank" rel="noopener">
+        <img src="https://imgurl.wwqjcejp.link/i/lili/lili2qp05.webp" alt="Image 5"></a>
+      </div>
+	  <div class="slide"><a 
+	  href="https://imgurl.wwqjcejp.link/i/lili/lili2qp06.webp" target="_blank" rel="noopener">
+        <img src="https://imgurl.wwqjcejp.link/i/lili/lili2qp06.webp" alt="Image 6"></a>
+      </div>
+	  <div class="slide"><a 
+	  href="https://imgurl.wwqjcejp.link/i/lili/lili2qp07.webp" target="_blank" rel="noopener">
+        <img src="https://imgurl.wwqjcejp.link/i/lili/lili2qp07.webp" alt="Image 7"></a>
+      </div>
+	  <div class="slide"><a 
+	  href="https://imgurl.wwqjcejp.link/i/lili/lili2qp08.webp" target="_blank" rel="noopener">
+        <img src="https://imgurl.wwqjcejp.link/i/lili/lili2qp08.webp" alt="Image 8"></a>
+      </div>
+	  <div class="slide"><a 
+	  href="https://imgurl.wwqjcejp.link/i/lili/lili2qp09.webp" target="_blank" rel="noopener">
+        <img src="https://imgurl.wwqjcejp.link/i/lili/lili2qp09.webp" alt="Image 9"></a>
+      </div>
+	  <div class="slide"><a 
+	  href="https://imgurl.wwqjcejp.link/i/lili/lili2qp10.webp" target="_blank" rel="noopener">
+        <img src="https://imgurl.wwqjcejp.link/i/lili/lili2qp10.webp" alt="Image 10"></a>
+      </div>
+	  <div class="slide"><a 
+	  href="https://imgurl.wwqjcejp.link/i/lili/lili2qp11.webp" target="_blank" rel="noopener">
+        <img src="https://imgurl.wwqjcejp.link/i/lili/lili2qp11.webp" alt="Image 11"></a>
+      </div>
+	  <div class="slide"><a 
+	  href="https://imgurl.wwqjcejp.link/i/lili/lili2qp12.webp" target="_blank" rel="noopener">
+        <img src="https://imgurl.wwqjcejp.link/i/lili/lili2qp12.webp" alt="Image 12"></a>
+      </div>
+    </div>
+    <div class="prev" onClick="changeSlide(-1)">&#10094;</div>
+    <div class="next" onClick="changeSlide(1)">&#10095;</div>
+    <div class="dots">
+      <span class="dot" onClick="currentSlide(0)"></span>
+      <span class="dot" onClick="currentSlide(1)"></span>
+      <span class="dot" onClick="currentSlide(2)"></span>
+      <span class="dot" onClick="currentSlide(3)"></span>
+      <span class="dot" onClick="currentSlide(4)"></span>
+	  <span class="dot" onClick="currentSlide(5)"></span>
+      <span class="dot" onClick="currentSlide(6)"></span>
+      <span class="dot" onClick="currentSlide(7)"></span>
+      <span class="dot" onClick="currentSlide(8)"></span>
+      <span class="dot" onClick="currentSlide(9)"></span>
+	  <span class="dot" onClick="currentSlide(10)"></span>
+      <span class="dot" onClick="currentSlide(11)"></span>
+    </div>
+  </div>
+
+  <script>
+    let currentIndex = 0;
+    const slides = document.querySelector('.slides');
+    const totalSlides = document.querySelectorAll('.slide').length;
+    const dots = document.querySelectorAll('.dot');
+
+    function updateSlide() {
+      slides.style.transform = `translateX(-${currentIndex * 100}%)`;
+      dots.forEach((dot, index) => {
+        dot.classList.toggle('active', index === currentIndex);
+      });
+    }
+
+    function changeSlide(n) {
+      currentIndex = (currentIndex + n + totalSlides) % totalSlides;
+      updateSlide();
+    }
+
+    function currentSlide(n) {
+      currentIndex = n;
+      updateSlide();
+    }
+
+    // 自动播放
+    let autoSlide = setInterval(() => {
+      changeSlide(1);
+    }, 3000);
+
+    // 鼠标悬停暂停自动播放
+    const container = document.querySelector('.slideshow-container');
+    container.addEventListener('mouseenter', () => clearInterval(autoSlide));
+    container.addEventListener('mouseleave', () => {
+      autoSlide = setInterval(() => {
+        changeSlide(1);
+      }, 3000);
+    });
+
+    // 初始化
+    updateSlide();
+  </script>
+</body>
